@@ -2,12 +2,14 @@ import type { Dictionary } from "./ru";
 
 const ro: Dictionary = {
   meta: {
-    homeTitle: "scutilabs — automatizarea proceselor: CRM, ERP și aplicații interne",
+    homeTitle: "scutilabs — site și CRM la cheie: comenzi, clienți, analiză",
     homeDescription:
-      "scutilabs dezvoltă CRM-uri, ERP-uri și aplicații interne care reduc munca manuală, conectează datele departamentelor și arată cine răspunde de fiecare etapă.",
+      "Realizăm site-ul companiei și îi conectăm imediat un CRM: comenzi, clienți și analiză într-un singur sistem. Dezvoltăm și ERP-uri și aplicații interne.",
     titleTemplate: "%s — scutilabs",
   },
   nav: {
+    offer: "Site + CRM",
+    clients: "Cazuri",
     services: "Direcții",
     portfolio: "Portofoliu",
     start: "Cum începem",
@@ -27,11 +29,45 @@ const ro: Dictionary = {
   },
   status: { live: "Funcțional", demo: "Demo disponibil", development: "În dezvoltare" },
   hero: {
-    title: "Procese fără muncă manuală",
-    lead: "scutilabs dezvoltă CRM-uri, ERP-uri și aplicații interne care reduc munca manuală, conectează datele departamentelor și arată cine răspunde de fiecare etapă.",
+    title: "Site și CRM la cheie",
+    lead: "Realizăm site-ul afacerii și îi conectăm imediat un CRM: comenzile ajung într-un singur sistem, fiecare client are un istoric, iar analiza arată ce funcționează.",
     primary: "Descrieți sarcina",
-    secondary: "Vedeți portofoliul",
+    secondary: "Vedeți cazurile",
     caption: "UY Scuti, constelația Scutul",
+  },
+  offer: {
+    badge: "Oferta principală",
+    title: "Site + CRM",
+    lead: "Comandați un site și primiți site-ul împreună cu sistemul care preia și gestionează comenzile. Nu mai trebuie să căutați separat un CRM și să îl legați de site.",
+    cta: "Discutăm un site cu CRM",
+    cases: "Vedeți cazurile",
+    price: "Comunicăm costul după analiza sarcinii: depinde de volumul site-ului și de modulele CRM alese.",
+    tableCaption: "Ce se întâmplă pe site și ce apare în CRM",
+    site: "Pe site",
+    crm: "În CRM",
+    rows: [
+      { site: "Clientul alege un produs sau un serviciu și trimite o cerere", crm: "Comanda este salvată, iar managerul primește o notificare" },
+      { site: "Lasă numele și telefonul", crm: "Apare fișa clientului cu istoricul comenzilor" },
+      { site: "Așteaptă un răspuns la comandă", crm: "Se văd statusul comenzii și responsabilul" },
+      { site: "Vine din reclame, căutare sau rețele sociale", crm: "Analiza arată sursele cererilor și vânzările" },
+    ],
+    extrasTitle: "Se poate adăuga",
+    extras: [
+      "Programări online",
+      "Conturi personale",
+      "Catalog de produse",
+      "Documente și facturi",
+      "Notificări în Telegram",
+      "Moderarea recenziilor",
+      "Prognoza achizițiilor",
+      "Mai multe limbi",
+    ],
+  },
+  clients: {
+    title: "Cazurile partenerilor noștri",
+    lead: "Companii pentru care realizăm site-ul împreună cu un CRM sau o platformă de lucru.",
+    site: "Site",
+    system: "Sistem",
   },
   directions: {
     title: "Direcții de automatizare",
@@ -120,7 +156,7 @@ const ro: Dictionary = {
     button: "Descrieți sarcina",
   },
   footer: {
-    about: "Aplicații pentru automatizarea proceselor de business: CRM, ERP, documente, achiziții și analiză.",
+    about: "Site-uri cu CRM, ERP și aplicații pentru automatizarea proceselor de business.",
     name: "Numele vine de la UY Scuti, o supergigantă roșie din constelația Scutul, una dintre cele mai mari stele cunoscute.",
     sections: "Secțiuni",
     directions: "Direcții",

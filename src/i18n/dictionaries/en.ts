@@ -2,12 +2,14 @@ import type { Dictionary } from "./ru";
 
 const en: Dictionary = {
   meta: {
-    homeTitle: "scutilabs — business process automation: CRM, ERP and internal apps",
+    homeTitle: "scutilabs — website and CRM in one build: orders, customers, analytics",
     homeDescription:
-      "scutilabs builds CRMs, ERPs and internal apps that cut manual work, connect data across departments and show who owns each step.",
+      "We build your company website and connect a CRM to it from day one: orders, customers and analytics in one system. We also build ERPs and internal apps.",
     titleTemplate: "%s — scutilabs",
   },
   nav: {
+    offer: "Website + CRM",
+    clients: "Cases",
     services: "Services",
     portfolio: "Portfolio",
     start: "Getting started",
@@ -27,11 +29,45 @@ const en: Dictionary = {
   },
   status: { live: "Live", demo: "Demo available", development: "In development" },
   hero: {
-    title: "Processes without manual work",
-    lead: "scutilabs builds CRMs, ERPs and internal apps that cut manual work, connect data across departments and show who owns each step.",
+    title: "Website and CRM in one build",
+    lead: "We build your business website and connect a CRM to it from day one: orders arrive in one system, every customer has a history, and analytics show what works.",
     primary: "Describe your task",
-    secondary: "See the portfolio",
+    secondary: "See the cases",
     caption: "UY Scuti, constellation Scutum",
+  },
+  offer: {
+    badge: "Main package",
+    title: "Website + CRM",
+    lead: "You order a website and get it together with the system that takes and manages your orders. There is no separate CRM to find and connect.",
+    cta: "Discuss a website with CRM",
+    cases: "See the cases",
+    price: "We quote after reviewing the task: the cost depends on the size of the website and the CRM modules you choose.",
+    tableCaption: "What happens on the website and what appears in the CRM",
+    site: "On the website",
+    crm: "In the CRM",
+    rows: [
+      { site: "A customer picks a product or service and sends a request", crm: "The order is saved and a manager is notified" },
+      { site: "Leaves a name and phone number", crm: "A customer profile appears with the order history" },
+      { site: "Waits for a reply about the order", crm: "The order status and the person responsible are visible" },
+      { site: "Arrives from ads, search or social media", crm: "Analytics show request sources and sales" },
+    ],
+    extrasTitle: "Can be added",
+    extras: [
+      "Online booking",
+      "Personal accounts",
+      "Product catalogue",
+      "Documents and invoices",
+      "Telegram notifications",
+      "Review moderation",
+      "Purchase forecast",
+      "Several languages",
+    ],
+  },
+  clients: {
+    title: "Our partners' cases",
+    lead: "Companies we build a website for together with a CRM or a working platform.",
+    site: "Website",
+    system: "System",
   },
   directions: {
     title: "Automation services",
@@ -120,7 +156,7 @@ const en: Dictionary = {
     button: "Describe your task",
   },
   footer: {
-    about: "Apps that automate business processes: CRM, ERP, documents, procurement and analytics.",
+    about: "Websites with a CRM, ERPs and apps that automate business processes.",
     name: "Named after UY Scuti, a red supergiant in the constellation Scutum and one of the largest known stars.",
     sections: "Sections",
     directions: "Services",

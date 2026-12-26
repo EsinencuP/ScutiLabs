@@ -79,6 +79,8 @@ export function SiteHeader({
   const solid = scrolled || menuOpen;
 
   const links = [
+    { href: `/${locale}#website-crm`, label: nav.offer, current: false },
+    { href: `/${locale}#clients`, label: nav.clients, current: false },
     { href: `/${locale}/portfolio`, label: nav.portfolio, current: inPortfolio },
     { href: `/${locale}#start`, label: nav.start, current: false },
     { href: `/${locale}#faq`, label: nav.faq, current: false },
@@ -122,7 +124,7 @@ export function SiteHeader({
                 aria-expanded={dropOpen}
                 aria-controls="services-menu"
                 onClick={() => setDropOpen((v) => !v)}
-                className={`inline-flex min-h-10 items-center gap-1 rounded-full px-3.5 transition-colors hover:bg-black/5 ${
+                className={`inline-flex min-h-10 items-center gap-1 rounded-full px-2.5 xl:px-3.5 transition-colors hover:bg-black/5 ${
                   inServices ? "font-medium" : ""
                 }`}
               >
@@ -157,11 +159,12 @@ export function SiteHeader({
               )}
             </li>
             {links.map((l) => (
-              <li key={l.href}>
+              // The FAQ link needs the extra width; below xl it stays in the footer.
+              <li key={l.href} className={l.href.endsWith("#faq") ? "hidden xl:block" : undefined}>
                 <Link
                   href={l.href}
                   aria-current={l.current ? "page" : undefined}
-                  className={`inline-flex min-h-10 items-center rounded-full px-3.5 transition-colors hover:bg-black/5 ${
+                  className={`inline-flex min-h-10 items-center whitespace-nowrap rounded-full px-2.5 xl:px-3.5 transition-colors hover:bg-black/5 ${
                     l.current ? "font-medium" : ""
                   }`}
                 >
@@ -174,7 +177,7 @@ export function SiteHeader({
 
         <div className="flex items-center gap-1.5">
           {langSwitch("hidden sm:flex")}
-          <Link href={`/${locale}/brief`} className="btn btn-primary btn-sm hidden md:inline-flex">
+          <Link href={`/${locale}/brief`} className="btn btn-primary btn-sm hidden whitespace-nowrap md:inline-flex">
             {nav.brief}
           </Link>
           <button

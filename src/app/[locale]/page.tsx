@@ -2,12 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AsciiStar } from "@/components/ascii-star";
+import { ClientCase } from "@/components/client-case";
 import { HashScroll } from "@/components/hash-scroll";
 import { PlusIcon } from "@/components/icons";
 import { PortfolioNote } from "@/components/portfolio-note";
 import { PortfolioLayout } from "@/components/portfolio-layout";
 import { StarSystem } from "@/components/star-system";
 import { JsonLd, Section } from "@/components/ui";
+import { WebsiteCrmOffer } from "@/components/website-crm-offer";
+import { clients } from "@/content/clients";
 import { projects } from "@/content/projects";
 import { services } from "@/content/services";
 import { isLocale, type Locale } from "@/i18n/config";
@@ -84,7 +87,7 @@ export default async function HomePage({ params }: Props) {
               <Link href={`/${locale}/brief`} className="btn btn-primary btn-glow">
                 {t.hero.primary}
               </Link>
-              <Link href={`/${locale}/portfolio`} className="btn btn-ghost">
+              <Link href={`/${locale}#clients`} className="btn btn-ghost">
                 {t.hero.secondary}
               </Link>
             </div>
@@ -97,6 +100,28 @@ export default async function HomePage({ params }: Props) {
           </div>
         </section>
       </div>
+
+      {/* Main offer */}
+      <div className="frame pt-2 md:pt-3" id="website-crm">
+        <section aria-labelledby="offer-title" className="panel py-20 md:py-28">
+          <div className="wrap">
+            <WebsiteCrmOffer locale={locale} offer={t.offer} />
+          </div>
+        </section>
+      </div>
+
+      {/* Clients */}
+      <Section id="clients" labelledBy="clients-title">
+        <h2 id="clients-title" className="display h-section">
+          {t.clients.title}
+        </h2>
+        <p className="lead mt-4 max-w-[52ch]">{t.clients.lead}</p>
+        <div className="mt-12 grid gap-4 md:mt-16 lg:gap-5">
+          {clients.map((c) => (
+            <ClientCase key={c.slug} client={c} locale={locale} t={t} />
+          ))}
+        </div>
+      </Section>
 
       {/* Directions */}
       <div className="frame pt-2 md:pt-3" id="directions">
