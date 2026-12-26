@@ -9,7 +9,6 @@ import { PortfolioNote } from "@/components/portfolio-note";
 import { PortfolioLayout } from "@/components/portfolio-layout";
 import { StarSystem } from "@/components/star-system";
 import { JsonLd, Section } from "@/components/ui";
-import { WebsiteCrmOffer } from "@/components/website-crm-offer";
 import { clients } from "@/content/clients";
 import { projects } from "@/content/projects";
 import { services } from "@/content/services";
@@ -97,15 +96,6 @@ export default async function HomePage({ params }: Props) {
             <p className="absolute bottom-4 left-5 z-10 rounded-full bg-white/85 px-3 py-1 text-xs text-ink-2 backdrop-blur-sm md:left-8">
               {t.hero.caption}
             </p>
-          </div>
-        </section>
-      </div>
-
-      {/* Main offer */}
-      <div className="frame pt-2 md:pt-3" id="website-crm">
-        <section aria-labelledby="offer-title" className="panel py-20 md:py-28">
-          <div className="wrap">
-            <WebsiteCrmOffer locale={locale} offer={t.offer} />
           </div>
         </section>
       </div>

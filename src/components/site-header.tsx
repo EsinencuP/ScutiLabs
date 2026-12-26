@@ -79,7 +79,6 @@ export function SiteHeader({
   const solid = scrolled || menuOpen;
 
   const links = [
-    { href: `/${locale}#website-crm`, label: nav.offer, current: false },
     { href: `/${locale}#clients`, label: nav.clients, current: false },
     { href: `/${locale}/portfolio`, label: nav.portfolio, current: inPortfolio },
     { href: `/${locale}#start`, label: nav.start, current: false },

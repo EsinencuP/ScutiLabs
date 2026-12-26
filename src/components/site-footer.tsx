@@ -52,11 +52,6 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               <h2 className="text-sm text-white/50">{t.footer.sections}</h2>
               <ul className="mt-4 space-y-2.5">
                 <li>
-                  <Link className="hover:underline" href={`/${locale}#website-crm`}>
-                    {t.nav.offer}
-                  </Link>
-                </li>
-                <li>
                   <Link className="hover:underline" href={`/${locale}#clients`}>
                     {t.nav.clients}
                   </Link>
